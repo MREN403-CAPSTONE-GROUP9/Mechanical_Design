@@ -10,6 +10,12 @@ This repository contains the mechanical design files and supporting engineering 
 - Snowplow should meet the road at a 65 degree angle [SIMA](https://resources.sima.org/snow-and-ice-resource-center/cutting-edge)
 - Should be at least height of tires?????
 
+## Design History
+Rev 0: Designed a generic plow that would use 2 linear actuators to accomplish the yaw and raise functions. This was assuming that a Husky A200 would be provided
+Rev 1: Designed a base model for the plow to attach to the Lynxmotion A4WD1 chassis. Utilizing a 4-bar lifting system to raise a plate that will later have the plow mounted. After this design was printed, it was found that the tolerance left for printing was not enough. 
+Rev 2: Enlarged the tolerances from Rev 1. Along with adding the second servo and the initial design of the plow. The plow is 385mm wide to account for the robot width when on an angle.
+
+
 ## Repository Structure
 
 | Folder | Description |
