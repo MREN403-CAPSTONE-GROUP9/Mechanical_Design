@@ -16,7 +16,7 @@ This repository contains the mechanical design files and supporting engineering 
 |---|---|
 | `CAD/` | SolidWorks parts, assemblies, and engineering drawings. |
 | `Design_Calculations/` | Supporting engineering calculations, component sizing, and mechanical analysis. |
-| `Concepts` | Preliminary sketches, design concepts, and reference material. |
+| `Concepts/` | Preliminary sketches, design concepts, and reference material. |
 | `Images/` | CAD renderings, diagrams, and project visuals. |
 
 ## Getting Started
